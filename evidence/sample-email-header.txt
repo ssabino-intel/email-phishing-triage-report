@@ -1,0 +1,21 @@
+Return-Path: <security-alert@example-alert.com>
+Received: from mail.example-alert.com (mail.example-alert.com. [198.51.100.24])
+        by mail.provider.com with ESMTPS id abc123
+        for <victim@example.com>;
+        Wed, 13 May 2026 10:24:18 -0300
+Received-SPF: softfail (provider.com: domain of transitioning security-alert@example-alert.com does not designate 198.51.100.24 as permitted sender)
+Authentication-Results: mail.provider.com;
+        spf=softfail smtp.mailfrom=example-alert.com;
+        dkim=none;
+        dmarc=fail header.from=example-alert.com
+From: "Security Team" <security-alert@example-alert.com>
+To: victim@example.com
+Subject: Urgent: Your account will be suspended
+Date: Wed, 13 May 2026 10:22:51 -0300
+Message-ID: <20260513102251.12345@mail.example-alert.com>
+Reply-To: support-login@example-alert-login.com
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+This is a simulated email header created for educational and portfolio purposes.
+No real private data is used in this project.
